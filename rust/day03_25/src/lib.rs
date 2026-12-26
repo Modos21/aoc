@@ -15,6 +15,7 @@ mod tests {
     #[test]
     fn test_file2() {
         if let Some(sum) = Day03::run(Part::One, testfile!("test2")) {
+            // probably wrong expected value
             assert_eq!(sum, 89);
         }
     }

@@ -57,7 +57,6 @@ macro_rules! run {
 macro_rules! testfile {
     ($name:literal) => {
         include_str!(concat!("../test/", $name, ".in"))
-        .strip_prefix("\u{feff}").unwrap()
     };
 }
 
