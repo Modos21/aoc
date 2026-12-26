@@ -10,6 +10,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "day01_26"
+version = "0.1.0"
+dependencies = [
+ "framework",
+]
+
+[[package]]
 name = "day02"
 version = "0.1.0"
 dependencies = [

@@ -3,9 +3,13 @@
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="ALL" />
   </component>
-  <component name="CMakePresetLoader"><![CDATA[{
-  "useNewFormat": true
-}]]></component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/OptionsDialog/SelectedPageId/@EntryValue" value="RiderCppLiveTemplatesSettings" type="string" />
+  </component>
+  <component name="CMakePresetLoader">{
+  &quot;useNewFormat&quot;: true
+}</component>
   <component name="CMakeProjectFlavorService">
     <option name="flavorId" value="CMakePlainProjectFlavor" />
   </component>
@@ -66,91 +70,18 @@
     </cargoProject>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d29ffc74-b50b-4aa2-92ba-62c5db7f185c" name="Changes" comment="started day08">
-      <change afterPath="$PROJECT_DIR$/C++/day01/input/input.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/C++/day01/src/main.cpp" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/aoc.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/aoc.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Cargo.Toml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Cargo.lock" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day01/Cargo.toml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day01/input/input.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day01/src/lib.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day01/src/main.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day01/src/task.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day01/test/test1.in" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day01/test/test2.in" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day01/test/test3.in" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day01/test/test4.in" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day02/Cargo.toml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day02/input/input.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day02/src/lib.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day02/src/main.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day02/src/task.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day02/test/test1.in" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day03/Cargo.toml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day03/input/input.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day03/src/lib.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day03/src/main.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day03/src/task.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day03/test/test1.in" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day03/test/test2.in" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day04/Cargo.lock" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day04/Cargo.toml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day04/input/input.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day04/src/lib.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day04/src/main.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day04/src/task.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day05/Cargo.toml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day05/input/input.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day05/src/lib.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day05/src/main.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day05/src/task.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day05/test/test1.in" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day05/test/test2.in" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day05/test/test3.in" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day05/test/test4.in" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day06/Cargo.toml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day06/input/input.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day06/src/main.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day06/src/task.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day07/Cargo.toml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day07/input/input.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day07/src/lib.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day07/src/main.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day07/src/task.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day07/test/test1.in" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day07/test/test10.in" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day07/test/test2.in" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day07/test/test3.in" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day07/test/test4.in" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day07/test/test5.in" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day07/test/test6.in" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day07/test/test7.in" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day07/test/test8.in" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day07/test/test9.in" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day08/Cargo.toml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day08/input/input.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day08/src/lib.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day08/src/main.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day08/src/task.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day09/Cargo.toml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day09/input/input.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day09/src/main.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day10/Cargo.toml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day10/input/input.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day10/src/main.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day11/Cargo.toml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day11/input/input.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day11/src/main.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day12/Cargo.toml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day12/input/input.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/day12/src/main.rs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/framework/Cargo.lock" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/framework/Cargo.toml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/framework/src/lib.rs" beforeDir="false" />
+    <list default="true" id="d29ffc74-b50b-4aa2-92ba-62c5db7f185c" name="Changes" comment="created a new folder structure for my solutions in other languages">
+      <change afterPath="$PROJECT_DIR$/C++/framework/include/aoc.hpp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/C++/framework/src/aoc.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/aoc.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/discord.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/editor.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/C++/day01/CMakeLists.txt" beforeDir="false" afterPath="$PROJECT_DIR$/C++/day01/CMakeLists.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/C++/day01/src/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/C++/day01/src/main.cpp" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -165,11 +96,12 @@
       <entry key="_D:/RustroverProjects/aoc" value="36ZX63lomOZVrHMGLckUYR4Snpa" />
     </persistenceIdMap>
   </component>
-  <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:Debug" />
+  <component name="ExecutionTargetManager" SELECTED_TARGET="RsBuildProfile:dev" />
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Rust File" />
+        <option value="C++ Header" />
       </list>
     </option>
   </component>
@@ -188,6 +120,9 @@
     &quot;accountId&quot;: &quot;7ab503c9-56f1-4134-ada8-21687fc2dae0&quot;
   }
 }</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/C++/framework/include/aoc.hpp" root0="FORCE_HIGHLIGHTING" />
+  </component>
   <component name="MacroExpansionManager">
     <option name="directoryName" value="ba0NZa8Q" />
   </component>
@@ -202,80 +137,84 @@
 }</component>
   <component name="ProjectId" id="36ZX63lomOZVrHMGLckUYR4Snpa" />
   <component name="ProjectLevelVcsManager">
+    <OptionsSetting value="false" id="Update" />
     <ConfirmationsSetting value="2" id="Add" />
   </component>
+  <component name="ProjectStatusUIService">{
+  &quot;uiKindId&quot;: &quot;Widget&quot;
+}</component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "CMake Application.aoc.executor": "Run",
-    "Cargo.Build day01.executor": "Run",
-    "Cargo.Run day01.executor": "Run",
-    "Cargo.Run day02.executor": "Run",
-    "Cargo.Run day03.executor": "Run",
-    "Cargo.Run day04.executor": "Run",
-    "Cargo.Run day05.executor": "Run",
-    "Cargo.Run day06.executor": "Run",
-    "Cargo.Run day07.executor": "Run",
-    "Cargo.Run day08.executor": "Run",
-    "Cargo.Test lib.executor": "Run",
-    "Cargo.Test lib::tests.executor": "Run",
-    "Cargo.Test tests::test (1).executor": "Run",
-    "Cargo.Test tests::test.executor": "Run",
-    "Cargo.Test tests::test_.executor": "Run",
-    "Cargo.Test tests::test_3x3_matrix.executor": "Run",
-    "Cargo.Test tests::test_file1 (1).executor": "Run",
-    "Cargo.Test tests::test_file1.executor": "Run",
-    "Cargo.Test tests::test_file10_part2.executor": "Run",
-    "Cargo.Test tests::test_file1_part2.executor": "Run",
-    "Cargo.Test tests::test_file2.executor": "Run",
-    "Cargo.Test tests::test_file2_part1.executor": "Run",
-    "Cargo.Test tests::test_file2_part2.executor": "Run",
-    "Cargo.Test tests::test_file3.executor": "Run",
-    "Cargo.Test tests::test_file3_part2.executor": "Run",
-    "Cargo.Test tests::test_file4.executor": "Run",
-    "Cargo.Test tests::test_file4_part2.executor": "Run",
-    "Cargo.Test tests::test_file5_part2.executor": "Run",
-    "Cargo.Test tests::test_file6_part2.executor": "Run",
-    "Cargo.Test tests::test_file7_part2.executor": "Run",
-    "Cargo.Test tests::test_file8_part2.executor": "Run",
-    "Cargo.Test tests::test_file9_part2.executor": "Run",
-    "Cargo.Test tests::test_file_1 (1).executor": "Run",
-    "Cargo.Test tests::test_file_1.executor": "Run",
-    "Cargo.Test tests::test_set.executor": "Run",
-    "Cargo.Test tests::test_set_filter.executor": "Run",
-    "Cargo.Test tests::test_set_local_var.executor": "Run",
-    "Cargo.Test tests::test_set_map_filter.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.RadMigrateCodeStyle": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.cidr.known.project.marker": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.readMode.enableVisualFormatting": "true",
-    "RunOnceActivity.rust.reset.selective.auto.import": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "RunOnceActivity.west.config.association.type.startup.service": "true",
-    "cf.first.check.clang-format": "false",
-    "cidr.known.project.marker": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "last_opened_file_path": "D:/RustroverProjects/aoc/C++/day01/input",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "org.rust.cargo.project.model.PROJECT_DISCOVERY": "true",
-    "org.rust.cargo.project.model.impl.CargoExternalSystemProjectAware.subscribe.first.balloon": "",
-    "settings.editor.selected.configurable": "CMakeSettings",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;CMake Application.aoc.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Build day01.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Run day01.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Run day02.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Run day03.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Run day04.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Run day05.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Run day06.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Run day07.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Run day08.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test lib.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test lib::tests.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test (1).executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_3x3_matrix.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_file1 (1).executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_file1.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_file10_part2.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_file1_part2.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_file2.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_file2_part1.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_file2_part2.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_file3.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_file3_part2.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_file4.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_file4_part2.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_file5_part2.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_file6_part2.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_file7_part2.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_file8_part2.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_file9_part2.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_file_1 (1).executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_file_1.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_set.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_set_filter.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_set_local_var.executor&quot;: &quot;Run&quot;,
+    &quot;Cargo.Test tests::test_set_map_filter.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.RadMigrateCodeStyle&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.rust.reset.selective.auto.import&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.west.config.association.type.startup.service&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/RustroverProjects/aoc/C++/day01/input&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;org.rust.cargo.project.model.PROJECT_DISCOVERY&quot;: &quot;true&quot;,
+    &quot;org.rust.cargo.project.model.impl.CargoExternalSystemProjectAware.subscribe.first.balloon&quot;: &quot;&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;fileTemplates&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="D:\RustroverProjects\aoc\C++\day01\input" />
@@ -285,15 +224,11 @@
       <recent name="D:\RustroverProjects\aoc\day09" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\RustroverProjects\aoc\C++\framework" />
       <recent name="D:\RustroverProjects\aoc\C++\day01" />
     </key>
   </component>
-  <component name="RunManager" selected="CMake Application.aoc">
-    <configuration default="true" type="CLionExternalRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true">
-      <method v="2">
-        <option name="CLION.EXTERNAL.BUILD" enabled="true" />
-      </method>
-    </configuration>
+  <component name="RunManager" selected="Cargo.Run day01">
     <configuration name="aoc" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="aoc" TARGET_NAME="aoc" CONFIG_NAME="Debug" RUN_TARGET_PROJECT_NAME="aoc" RUN_TARGET_NAME="aoc">
       <method v="2">
         <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
@@ -317,6 +252,7 @@
       </method>
     </configuration>
     <configuration name="Run day01" type="CargoCommandRunConfiguration" factoryName="Cargo Command" temporary="true">
+      <option name="buildProfileId" value="dev" />
       <option name="command" value="run --package day01 --bin day01" />
       <option name="workingDirectory" value="file://$PROJECT_DIR$/rust" />
       <envs />
@@ -391,14 +327,13 @@
       <item itemvalue="Cargo.Run day02" />
       <item itemvalue="Cargo.Test tests::test (1)" />
       <item itemvalue="Cargo.Test tests::test_set" />
-      <item itemvalue="CMake Application.aoc" />
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Cargo.Run day02" />
         <item itemvalue="Cargo.Run day01" />
         <item itemvalue="Cargo.Build day01" />
         <item itemvalue="Cargo.Run day01" />
+        <item itemvalue="Cargo.Run day02" />
         <item itemvalue="Cargo.Build day01" />
       </list>
     </recent_temporary>
@@ -434,7 +369,14 @@
       <workItem from="1769330544122" duration="56000" />
       <workItem from="1777663277881" duration="630000" />
       <workItem from="1783078285356" duration="2220000" />
-      <workItem from="1783080791409" duration="234000" />
+      <workItem from="1783080791409" duration="8737000" />
+      <workItem from="1784836671820" duration="32000" />
+      <workItem from="1785502384562" duration="153000" />
+      <workItem from="1787865718070" duration="61000" />
+      <workItem from="1788206466262" duration="788000" />
+      <workItem from="1789153256788" duration="747000" />
+      <workItem from="1792144706536" duration="22000" />
+      <workItem from="1796476031128" duration="364000" />
     </task>
     <task id="LOCAL-00001" summary="added crates for other days">
       <option name="closed" value="true" />
@@ -700,7 +642,15 @@
       <option name="project" value="LOCAL" />
       <updated>1765793570804</updated>
     </task>
-    <option name="localTasksCounter" value="34" />
+    <task id="LOCAL-00034" summary="created a new folder structure for my solutions in other languages">
+      <option name="closed" value="true" />
+      <created>1783081200353</created>
+      <option name="number" value="00034" />
+      <option name="presentableId" value="LOCAL-00034" />
+      <option name="project" value="LOCAL" />
+      <updated>1783081200353</updated>
+    </task>
+    <option name="localTasksCounter" value="35" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -717,7 +667,6 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="CHECK_NEW_TODO" value="false" />
-    <MESSAGE value="refactored day01" />
     <MESSAGE value="created crates for upcoming days" />
     <MESSAGE value="renamed res folder to test folder" />
     <MESSAGE value="changed file extension to txt" />
@@ -742,7 +691,8 @@
     <MESSAGE value="solved part 2 iteratively (running took only a few ms)" />
     <MESSAGE value="added framework dep to remaining days" />
     <MESSAGE value="started day08" />
-    <option name="LAST_COMMIT_MESSAGE" value="started day08" />
+    <MESSAGE value="created a new folder structure for my solutions in other languages" />
+    <option name="LAST_COMMIT_MESSAGE" value="created a new folder structure for my solutions in other languages" />
     <option name="OPTIMIZE_IMPORTS_BEFORE_PROJECT_COMMIT" value="true" />
   </component>
   <component name="XDebuggerManager">
