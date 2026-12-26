@@ -1,5 +1,5 @@
 use crate::task::Day01;
-use framework::{run, Part, Solution};
+use framework::{Part, Solution, run};
 
 mod task;
 
