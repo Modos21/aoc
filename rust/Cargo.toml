@@ -2,19 +2,21 @@
 members = [
     "framework",
     "day01_25",
-    "day02",
+    "day02_25",
     "day03_25",
-    "day04",
-    "day05",
-    "day06",
-    "day07",
-    "day08",
-    "day09",
-    "day10",
-    "day11",
-    "day12",
+    "day04_25",
+    "day05_25",
+    "day06_25",
+    "day07_25",
+    "day08_25",
+    "day09_25",
+    "day10_25",
+    "day11_25",
+    "day12_25",
     "day01_26",
     "day02_26",
-    "day03_26"
-]
+    "day03_26",
+    "day04_26",
+    "day05_26",
+    "day06_26"]
 resolver = "3"

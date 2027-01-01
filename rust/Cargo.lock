@@ -17,7 +17,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "day02"
+name = "day02_25"
 version = "0.1.0"
 dependencies = [
  "framework",
@@ -45,63 +45,84 @@ dependencies = [
 ]
 
 [[package]]
-name = "day04"
+name = "day04_25"
 version = "0.1.0"
 dependencies = [
  "framework",
 ]
 
 [[package]]
-name = "day05"
+name = "day04_26"
 version = "0.1.0"
 dependencies = [
  "framework",
 ]
 
 [[package]]
-name = "day06"
+name = "day05_25"
 version = "0.1.0"
 dependencies = [
  "framework",
 ]
 
 [[package]]
-name = "day07"
+name = "day05_26"
 version = "0.1.0"
 dependencies = [
  "framework",
 ]
 
 [[package]]
-name = "day08"
+name = "day06_25"
 version = "0.1.0"
 dependencies = [
  "framework",
 ]
 
 [[package]]
-name = "day09"
+name = "day06_26"
 version = "0.1.0"
 dependencies = [
  "framework",
 ]
 
 [[package]]
-name = "day10"
+name = "day07_25"
 version = "0.1.0"
 dependencies = [
  "framework",
 ]
 
 [[package]]
-name = "day11"
+name = "day08_25"
 version = "0.1.0"
 dependencies = [
  "framework",
 ]
 
 [[package]]
-name = "day12"
+name = "day09_25"
+version = "0.1.0"
+dependencies = [
+ "framework",
+]
+
+[[package]]
+name = "day10_25"
+version = "0.1.0"
+dependencies = [
+ "framework",
+]
+
+[[package]]
+name = "day11_25"
+version = "0.1.0"
+dependencies = [
+ "framework",
+]
+
+[[package]]
+name = "day12_25"
 version = "0.1.0"
 dependencies = [
  "framework",
