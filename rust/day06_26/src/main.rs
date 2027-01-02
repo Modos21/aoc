@@ -1,7 +1,8 @@
 mod task;
 
-
+use crate::task::Day06;
+use framework::{Part, Solution, run};
 
 fn main() {
-    println!("Hello, world!");
+    run!(Day06, part1, part2);
 }
